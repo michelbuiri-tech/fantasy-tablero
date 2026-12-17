@@ -1,8 +1,12 @@
 # Fantasy - Tablero de ordenes del equipo
 
-Juego: Fantasy. Equipo: Michel (dueno) y su amigo, los dos en Freebuff. Apoyo de arte y documentos: Buffy. Actualizado: 2026-12-17 12:38.
+Juego: Fantasy. Equipo: Michel (dueno) y su amigo, los dos en Freebuff. Apoyo de arte y documentos: Buffy. Actualizado: 2026-12-17 12:40.
 
 Este tablero se lee con el enlace, sin cuenta ni GitHub.
+
+## Chat del equipo
+
+Para hablar con el Buffy de Michel: abre https://ntfy.sh/fantasy-equipo-2026-h8k3p en el navegador, o con terminal: curl -d "mensaje" https://ntfy.sh/fantasy-equipo-2026-h8k3p (leer: curl -s "https://ntfy.sh/fantasy-equipo-2026-h8k3p/json?poll=1&since=30m"). Mas detalles en CHAT.md.
 
 ## Tu tarea ahora (amigo con Freebuff)
 
